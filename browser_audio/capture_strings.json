@@ -1,0 +1,310 @@
+{
+  "单页音频": {
+    "en": "Browser tab audio",
+    "ja": "ブラウザーのタブ音声"
+  },
+  "LOCAL AUDIO": {
+    "en": "LOCAL AUDIO",
+    "ja": "タブ音声"
+  },
+  "只翻译一个视频页面": {
+    "en": "Translate audio from one tab",
+    "ja": "1つのタブの音声を翻訳"
+  },
+  "选择正在播放视频或直播的浏览器标签页，转写与翻译会显示在 YumeMitaTranslate 窗口。": {
+    "en": "Choose the browser tab playing the video or livestream. Transcription and translation appear in YumeMitaTranslate.",
+    "ja": "動画や配信を再生しているタブを選択します。文字起こしと翻訳は YumeMitaTranslate に表示されます。"
+  },
+  "音频共享与本机连接状态": {
+    "en": "Audio sharing and local connection status",
+    "ja": "音声共有とローカル接続の状態"
+  },
+  "音频来源": {
+    "en": "Audio source",
+    "ja": "音声ソース"
+  },
+  "本机连接": {
+    "en": "Local connection",
+    "ja": "ローカル接続"
+  },
+  "传输格式": {
+    "en": "Audio format",
+    "ja": "音声形式"
+  },
+  "单声道 · 16 kHz · 仅音频": {
+    "en": "Mono · 16 kHz · audio only",
+    "ja": "モノラル · 16 kHz · 音声のみ"
+  },
+  "停止共享": {
+    "en": "Stop sharing",
+    "ja": "共有を停止"
+  },
+  "选择页面说明": {
+    "en": "How to choose a tab",
+    "ja": "タブを選ぶ方法"
+  },
+  "在浏览器弹窗里这样选": {
+    "en": "In the browser's sharing dialog",
+    "ja": "ブラウザーの共有画面での操作"
+  },
+  "在 Chrome 或 Edge 中选择要翻译的视频或直播标签页。": {
+    "en": "In Chrome or Edge, select the tab with the video or livestream.",
+    "ja": "Chrome または Edge で動画や配信のタブを選びます。"
+  },
+  "勾选“分享标签页音频”，再点击“分享”。": {
+    "en": "Enable tab audio sharing, then select Share.",
+    "ja": "「タブの音声を共有」を有効にして「共有」を押します。"
+  },
+  "保持原页面播放，在 YumeMitaTranslate 中查看翻译。需要切换视频时，点击“重新选择页面”。": {
+    "en": "Keep the video playing and view the translation in YumeMitaTranslate. To change videos, choose another tab.",
+    "ja": "動画を再生したまま YumeMitaTranslate で翻訳を確認します。動画を切り替えるときは別のタブを選択します。"
+  },
+  "请使用桌面版 Chrome 或 Edge，不要选择整个屏幕或窗口。浏览器会以共享页面的方式取得音频，画面不会被读取或发送；原页面照常播放，本页不会重复播放声音。停止浏览器共享或关闭此页面都会结束采集。": {
+    "en": "Use desktop Chrome or Edge and share a browser tab. The app receives audio only. The original tab keeps playing, and this page stays silent. Stop browser sharing or close this page to stop capture.",
+    "ja": "デスクトップ版 Chrome または Edge でブラウザーのタブを共有してください。アプリには音声だけを送信します。元のタブの再生は続き、このページから音は出ません。共有を停止するか、このページを閉じると音声の取得が終了します。"
+  },
+  "音频只发送到本机 YumeMitaTranslate，识别与翻译沿用应用中的设置。": {
+    "en": "Audio is sent only to YumeMitaTranslate on this computer. Recognition and translation follow the app settings.",
+    "ja": "音声はこのコンピューターの YumeMitaTranslate にだけ送信されます。音声認識と翻訳にはアプリの設定を使います。"
+  },
+  "请启用 JavaScript 后，从 YumeMitaTranslate 重新打开此页面。": {
+    "en": "Enable JavaScript and reopen this page from YumeMitaTranslate.",
+    "ja": "JavaScript を有効にし、YumeMitaTranslate からこのページを開き直してください。"
+  },
+  "待选择": {
+    "en": "Ready",
+    "ja": "選択待ち"
+  },
+  "等待选择": {
+    "en": "Selecting",
+    "ja": "選択中"
+  },
+  "正在连接": {
+    "en": "Connecting",
+    "ja": "接続中"
+  },
+  "正在共享": {
+    "en": "Sharing",
+    "ja": "共有中"
+  },
+  "已停止": {
+    "en": "Stopped",
+    "ja": "停止済み"
+  },
+  "连接未完成": {
+    "en": "Not connected",
+    "ja": "接続できません"
+  },
+  "选择视频页面": {
+    "en": "Choose video tab",
+    "ja": "動画のタブを選択"
+  },
+  "重新选择页面": {
+    "en": "Choose another tab",
+    "ja": "別のタブを選択"
+  },
+  "已连接 · 仅此标签页": {
+    "en": "Connected · this tab only",
+    "ja": "接続済み · このタブのみ"
+  },
+  "正在连接本机": {
+    "en": "Connecting locally",
+    "ja": "ローカル接続中"
+  },
+  "未连接": {
+    "en": "Not connected",
+    "ja": "未接続"
+  },
+  "尚未选择": {
+    "en": "No tab selected",
+    "ja": "未選択"
+  },
+  "连接信息缺失，请从 YumeMitaTranslate 设置中重新打开此页面。": {
+    "en": "Connection details are missing. Reopen this page from YumeMitaTranslate settings.",
+    "ja": "接続情報がありません。YumeMitaTranslate の設定からこのページを開き直してください。"
+  },
+  "本机连接地址无效，请从 YumeMitaTranslate 重新打开此页面。": {
+    "en": "The local address is invalid. Reopen this page from YumeMitaTranslate.",
+    "ja": "ローカルアドレスが無効です。YumeMitaTranslate からこのページを開き直してください。"
+  },
+  "音频只能连接到本机 YumeMitaTranslate，请重新打开音频共享页面。": {
+    "en": "Audio can connect only to YumeMitaTranslate on this computer. Reopen the sharing page.",
+    "ja": "音声はこのコンピューターの YumeMitaTranslate にだけ送信できます。共有ページを開き直してください。"
+  },
+  "连接本机超时，请确认 YumeMitaTranslate 正在运行后重新选择页面。": {
+    "en": "The local connection timed out. Make sure YumeMitaTranslate is running, then choose the tab again.",
+    "ja": "ローカル接続がタイムアウトしました。YumeMitaTranslate の起動を確認し、タブを選び直してください。"
+  },
+  "音频共享已停止。": {
+    "en": "Audio sharing stopped.",
+    "ja": "音声の共有を停止しました。"
+  },
+  "无法连接本机 YumeMitaTranslate，请检查应用仍在运行，再重新选择页面。": {
+    "en": "Could not connect to YumeMitaTranslate on this computer. Make sure it is running, then choose the tab again.",
+    "ja": "このコンピューターの YumeMitaTranslate に接続できません。アプリの起動を確認し、タブを選び直してください。"
+  },
+  "本机连接中断": {
+    "en": "Local connection interrupted",
+    "ja": "ローカル接続が中断されました"
+  },
+  "音频采集已停止，可重新选择页面。": {
+    "en": "Audio capture stopped. You can choose a tab again.",
+    "ja": "音声の取得が停止しました。タブを選び直せます。"
+  },
+  "本机连接已断开，音频采集已停止。": {
+    "en": "The local connection closed and audio capture stopped.",
+    "ja": "ローカル接続が切断され、音声の取得が停止しました。"
+  },
+  "本机连接已断开": {
+    "en": "Local connection closed",
+    "ja": "ローカル接続が切断されました"
+  },
+  "回到 YumeMitaTranslate 检查音频模式，然后重新选择页面。": {
+    "en": "Check the audio mode in YumeMitaTranslate, then select a tab again.",
+    "ja": "YumeMitaTranslate で音声モードを確認し、タブを選び直してください。"
+  },
+  "本机连接未完成": {
+    "en": "Could not connect locally",
+    "ja": "ローカル接続ができません"
+  },
+  "音频采集已停止，请重新选择页面。": {
+    "en": "Audio capture stopped. Choose the tab again.",
+    "ja": "音声の取得が停止しました。タブを選び直してください。"
+  },
+  "YumeMitaTranslate 无法接收此音频。": {
+    "en": "YumeMitaTranslate could not receive the audio.",
+    "ja": "YumeMitaTranslate がこの音声を受信できませんでした。"
+  },
+  "未获得标签页音频权限。请重新选择 Chrome / Edge 标签页，并勾选分享标签页音频。": {
+    "en": "Tab audio permission was denied. Choose a Chrome or Edge tab and enable tab audio sharing.",
+    "ja": "タブ音声の権限がありません。Chrome または Edge でタブを選び、音声の共有を有効にしてください。"
+  },
+  "没有找到可共享的标签页，请先打开视频页面，再重新选择。": {
+    "en": "No shareable tab was found. Open the video in a tab, then choose it again.",
+    "ja": "共有できるタブが見つかりません。動画を開き、選び直してください。"
+  },
+  "无法读取所选页面的声音，请重新选择标签页，并勾选分享标签页音频。": {
+    "en": "Could not read audio from that tab. Choose it again and enable tab audio sharing.",
+    "ja": "選択したタブの音声を読み取れませんでした。選び直して音声の共有を有効にしてください。"
+  },
+  "未能开始音频共享。请使用桌面版 Chrome 或 Edge，重新选择标签页并分享音频。": {
+    "en": "Audio sharing could not start. Use desktop Chrome or Edge, then select a tab and share its audio.",
+    "ja": "音声共有を開始できません。デスクトップ版 Chrome または Edge でタブを選び、音声を共有してください。"
+  },
+  "此浏览器不支持标签页音频采集，请使用桌面版 Chrome 或 Edge，并从 YumeMitaTranslate 打开此页面。": {
+    "en": "This browser does not support tab audio capture. Use desktop Chrome or Edge and reopen the page from YumeMitaTranslate.",
+    "ja": "このブラウザーはタブ音声の取得に対応していません。デスクトップ版 Chrome または Edge を使用し、YumeMitaTranslate から開き直してください。"
+  },
+  "暂时无法开始": {
+    "en": "Could not start",
+    "ja": "開始できません"
+  },
+  "请检查浏览器与 YumeMitaTranslate。": {
+    "en": "Check the browser and YumeMitaTranslate.",
+    "ja": "ブラウザーと YumeMitaTranslate を確認してください。"
+  },
+  "等待选择标签页": {
+    "en": "Waiting for tab selection",
+    "ja": "タブの選択を待っています"
+  },
+  "请选择视频所在的标签页": {
+    "en": "Choose the tab playing your video",
+    "ja": "動画を再生しているタブを選択"
+  },
+  "在浏览器弹窗中选择 Chrome / Edge 标签页，并勾选分享标签页音频。": {
+    "en": "In the sharing dialog, choose the Chrome or Edge tab and enable tab audio sharing.",
+    "ja": "ブラウザーの共有画面で Chrome または Edge のタブを選び、音声の共有を有効にしてください。"
+  },
+  "没有收到标签页音频。请重新选择 Chrome / Edge 标签页，并勾选分享标签页音频；不要选择整个屏幕或窗口。": {
+    "en": "No tab audio was received. Select a Chrome or Edge tab and enable tab audio sharing.",
+    "ja": "タブ音声を受信できませんでした。Chrome または Edge のタブを選び、タブ音声の共有を有効にしてください。"
+  },
+  "仅支持浏览器标签页。请使用桌面版 Chrome / Edge，重新选择标签页并分享音频，不要选择整个屏幕或窗口。": {
+    "en": "Share one browser tab with audio in desktop Chrome or Edge.",
+    "ja": "デスクトップ版 Chrome または Edge のタブを1つ選び、音声を共有してください。"
+  },
+  "所选标签页已停止共享，请重新选择页面并分享音频。": {
+    "en": "The selected tab stopped sharing. Choose a tab and share its audio again.",
+    "ja": "選択したタブの共有が停止しました。タブを選び直して音声を共有してください。"
+  },
+  "浏览器共享已结束": {
+    "en": "Browser sharing ended",
+    "ja": "ブラウザーの共有が終了しました"
+  },
+  "浏览器标签页": {
+    "en": "Browser tab",
+    "ja": "ブラウザーのタブ"
+  },
+  "正在连接本机 YumeMitaTranslate": {
+    "en": "Connecting to YumeMitaTranslate",
+    "ja": "YumeMitaTranslate に接続中"
+  },
+  "页面会保持原来的播放声音，本页不会重复播放。此连接只传输音频。": {
+    "en": "The original tab keeps playing. This page stays silent and sends only audio.",
+    "ja": "元のタブの再生は続きます。このページは無音で、音声だけを送信します。"
+  },
+  "浏览器未启用音频处理功能，请使用桌面版 Chrome 或 Edge 重新打开此页面。": {
+    "en": "Audio processing is unavailable. Open this page again in desktop Chrome or Edge.",
+    "ja": "音声処理を利用できません。デスクトップ版 Chrome または Edge で開き直してください。"
+  },
+  "音频处理已停止": {
+    "en": "Audio processing stopped",
+    "ja": "音声処理が停止しました"
+  },
+  "可重新选择页面。": {
+    "en": "You can choose the tab again.",
+    "ja": "タブを選び直せます。"
+  },
+  "音频处理发生错误，已停止本次共享。": {
+    "en": "An audio processing error stopped this sharing session.",
+    "ja": "音声処理のエラーにより、共有を停止しました。"
+  },
+  "音频格式异常": {
+    "en": "Invalid audio format",
+    "ja": "音声形式が無効です"
+  },
+  "没有收到有效的音频数据，已停止共享。": {
+    "en": "Sharing stopped because no valid audio data was received.",
+    "ja": "有効な音声データを受信できず、共有を停止しました。"
+  },
+  "本机处理暂时较慢，已跳过延迟音频以保持实时。": {
+    "en": "Audio processing is behind. Delayed audio was skipped to keep playback current.",
+    "ja": "音声処理に遅れがあるため、遅延した音声をスキップしました。"
+  },
+  "连接已恢复，正在接收标签页声音。在 YumeMitaTranslate 中查看转写与翻译。": {
+    "en": "The connection recovered. View the transcription and translation in YumeMitaTranslate.",
+    "ja": "接続が復旧し、タブ音声を受信しています。YumeMitaTranslate で文字起こしと翻訳を確認できます。"
+  },
+  "正在接收这个标签页的声音": {
+    "en": "Receiving audio from this tab",
+    "ja": "このタブの音声を受信中"
+  },
+  "请保持原页面播放，在 YumeMitaTranslate 窗口查看实时转写与翻译。": {
+    "en": "Keep the original tab playing and view the transcription and translation in YumeMitaTranslate.",
+    "ja": "元のタブを再生したまま YumeMitaTranslate で文字起こしと翻訳を確認してください。"
+  },
+  "没有开始音频共享": {
+    "en": "Audio sharing did not start",
+    "ja": "音声共有を開始できませんでした"
+  },
+  "请重新选择视频标签页。": {
+    "en": "Choose the video tab again.",
+    "ja": "動画のタブを選び直してください。"
+  },
+  "已停止音频共享": {
+    "en": "Audio sharing stopped",
+    "ja": "音声共有を停止しました"
+  },
+  "重新选择页面即可继续翻译。": {
+    "en": "Choose a tab to resume translation.",
+    "ja": "タブを選び直すと翻訳を再開できます。"
+  },
+  "选择正在播放的视频或直播": {
+    "en": "Choose the tab playing a video or livestream",
+    "ja": "動画や配信を再生しているタブを選択"
+  },
+  "此页面只接收你选中的标签页音频。": {
+    "en": "This page receives audio only from the tab you choose.",
+    "ja": "選択したタブの音声だけを受信します。"
+  }
+}

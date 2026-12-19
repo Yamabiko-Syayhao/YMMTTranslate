@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.onnx binary
+*.bin binary
+*.spm binary
+*.png binary
+*.webp binary
+*.json -text
+

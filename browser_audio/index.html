@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>YumeMitaTranslate · 单页音频</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #14151b;
+        --surface: #1c1e27;
+        --text: #ececf3;
+        --muted: #a5a7b7;
+        --line: #323543;
+        --accent: #b394ed;
+        --button: #8964c5;
+        --error: #ffb7b7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          15px/1.7 "Microsoft YaHei UI",
+          "PingFang SC",
+          system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(680px, 100%);
+        margin: 0 auto;
+        padding: 52px 24px 32px;
+      }
+      .brand {
+        color: var(--accent);
+        font-size: 13px;
+        letter-spacing: 0.1em;
+      }
+      h1 {
+        margin: 8px 0 10px;
+        font-size: 30px;
+        line-height: 1.4;
+        font-weight: 650;
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 17px;
+        font-weight: 600;
+      }
+      p {
+        margin: 0 0 12px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .card {
+        margin: 28px 0 22px;
+        padding: 24px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+      }
+      .badge {
+        display: inline-flex;
+        gap: 8px;
+        align-items: center;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 3px 12px;
+        margin-bottom: 16px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .badge[data-state="active"] {
+        color: var(--accent);
+      }
+      .badge[data-state="error"] {
+        color: var(--error);
+      }
+      #status-detail {
+        min-height: 26px;
+      }
+      dl {
+        margin: 18px 0 22px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: 76px 1fr;
+        gap: 7px 14px;
+        font-size: 14px;
+      }
+      dt {
+        color: var(--muted);
+      }
+      dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      button {
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 10px 18px;
+        background: transparent;
+        color: var(--text);
+        font: inherit;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      button.primary {
+        background: var(--button);
+        border-color: var(--button);
+        color: white;
+      }
+      button:hover:not(:disabled) {
+        filter: brightness(1.15);
+      }
+      button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.42;
+      }
+      #error-message {
+        margin: 16px 0 0;
+        color: var(--error);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      ol {
+        padding-left: 22px;
+        margin: 10px 0 20px;
+      }
+      li {
+        margin: 7px 0;
+      }
+      strong {
+        font-weight: 600;
+      }
+      .note {
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: var(--muted);
+      }
+      footer {
+        color: var(--muted);
+        font-size: 12px;
+        margin-top: 26px;
+        text-align: center;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          color-scheme: light;
+          --bg: #f5f5f8;
+          --surface: #fff;
+          --text: #262633;
+          --muted: #686b7d;
+          --line: #dedee8;
+          --accent: #7951b5;
+          --button: #7951b5;
+          --error: #a72b40;
+        }
+      }
+      @media (max-width: 480px) {
+        main {
+          padding: 28px 18px;
+        }
+        .card {
+          padding: 18px;
+        }
+        h1 {
+          font-size: 26px;
+        }
+        .actions button {
+          flex: 1;
+        }
+      }
+    </style>
+    <script src="/capture.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div class="brand">YumeMitaTranslate · LOCAL AUDIO</div>
+      <h1>只翻译一个视频页面</h1>
+      <p class="muted">
+        选择正在播放视频或直播的浏览器标签页，转写与翻译会显示在 YumeMitaTranslate 窗口。
+      </p>
+
+      <section class="card" aria-label="音频共享与本机连接状态">
+        <div id="status-badge" class="badge" data-state="idle">
+          <span class="dot" aria-hidden="true"></span><span id="status-label">待选择</span>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <h2 id="status-title">选择正在播放的视频或直播</h2>
+          <p id="status-detail" class="muted">此页面只接收你选中的标签页音频。</p>
+        </div>
+        <dl>
+          <dt>音频来源</dt>
+          <dd id="source-name">尚未选择</dd>
+          <dt>本机连接</dt>
+          <dd id="connection-state">未连接</dd>
+          <dt>传输格式</dt>
+          <dd>单声道 · 16 kHz · 仅音频</dd>
+        </dl>
+        <div class="actions">
+          <button id="choose-button" class="primary" type="button">选择视频页面</button>
+          <button id="stop-button" type="button" disabled>停止共享</button>
+        </div>
+        <p id="error-message" role="alert" hidden></p>
+      </section>
+
+      <section aria-label="选择页面说明">
+        <h2>在浏览器弹窗里这样选</h2>
+        <ol>
+          <li>在 Chrome 或 Edge 中选择要翻译的视频或直播标签页。</li>
+          <li>勾选“分享标签页音频”，再点击“分享”。</li>
+          <li>
+            保持原页面播放，在 YumeMitaTranslate 中查看翻译。需要切换视频时，点击“重新选择页面”。
+          </li>
+        </ol>
+        <!-- prettier-ignore -->
+        <p class="note">
+          请使用桌面版 Chrome 或 Edge，不要选择整个屏幕或窗口。浏览器会以共享页面的方式取得音频，画面不会被读取或发送；原页面照常播放，本页不会重复播放声音。停止浏览器共享或关闭此页面都会结束采集。
+        </p>
+      </section>
+      <footer>音频只发送到本机 YumeMitaTranslate，识别与翻译沿用应用中的设置。</footer>
+    </main>
+    <noscript>请启用 JavaScript 后，从 YumeMitaTranslate 重新打开此页面。</noscript>
+  </body>
+</html>
