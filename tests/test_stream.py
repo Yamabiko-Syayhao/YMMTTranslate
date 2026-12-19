@@ -42,6 +42,20 @@ class Streaming(TestCase):
         self.assertEqual(events[-1][0], "文末")
         self.assertEqual(decoder.total, len(events[-1][1]))
 
+    def test_brief_voiced_answers_and_interrupted_speech(self):
+        events = []
+        decoder = mock.Mock()
+        decoder.read.return_value = "はい"
+        lane = Lane(decoder, lambda s: float(s.std() > 0.01), lambda s, a: events.append(s))
+        rng = np.random.default_rng(22)
+        for _ in range(3):
+            lane.push(rng.normal(0, 0.09, 512).astype(np.float32))
+        for _ in range(18):
+            lane.push(np.zeros(512, np.float32))
+        self.assertFalse(events)
+        lane.flush()
+        self.assertEqual(events, ["はい"])
+
     def test_silero_no_drafts_for_silence_dc_noise_and_tone(self):
         events = []
         lane = Lane(Decoder(Model("ja")), Voice(vad_model()), lambda s, a: events.append(s))

@@ -187,6 +187,11 @@ class Lane:
         # 短应答保留至少两包连续人声和能量检测。没有初稿时只给高置信片段二次识别。
         audible = has_audio_signal(audio)
         brief = self.hits >= 2 and self.peak >= 0.80
+        if brief and self.hits < 10 and audible:
+            # 避免把持续单频提示音当成“嗯”。只检查短应答，保留频谱有变化的人声。
+            power = np.abs(np.fft.rfft(audio * np.hanning(audio.size))) ** 2
+            center = int(np.argmax(power))
+            brief = power[max(0, center - 4) : center + 5].sum() < 0.92 * power.sum()
         if not audible or (self.hits < 4 and not brief):
             result = ""
         if result or (
