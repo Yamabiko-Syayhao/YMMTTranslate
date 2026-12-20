@@ -2,7 +2,7 @@
 
 Windows x64 直播听译工具。默认在电脑上把日语翻译成简体中文。声音识别、翻译和界面分开运行，点击「开始识别」后才加载语音模型。
 ## 普通用户直接在这里下载即可
-下载 [YumeMitaTranslate-1.7.1-Windows-x64.zip](https://github.com/你的用户名/仓库名/releases/latest)。
+下载 [YumeMitaTranslate-1.7.1-Windows-x64.zip](https://github.com//Yamabiko-Syayhao/YMMTTranslate/releases/latest)
 
 ## 1.7.1 更新和验证
 
